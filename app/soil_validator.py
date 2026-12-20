@@ -24,7 +24,7 @@ from app.soil_intelligence import SOIL_PARAMETERS
 # These are not universal laboratory requirements.
 
 ALLOWED_UNITS = {
-    "ph": {"", None},
+    "ph": {None, ""},
 
     "ec": {"dS/m"},
 
@@ -36,19 +36,18 @@ ALLOWED_UNITS = {
 
     "potassium": {"kg/ha", "mg/kg"},
 
-    "sulphur": {"mg/kg"},
+    "sulphur": {"mg/kg", "ppm", "ppm (mg/kg)"},
 
-    "zinc": {"mg/kg"},
+    "zinc": {"mg/kg", "ppm", "ppm (mg/kg)"},
 
-    "iron": {"mg/kg"},
+    "iron": {"mg/kg", "ppm", "ppm (mg/kg)"},
 
-    "copper": {"mg/kg"},
+    "copper": {"mg/kg", "ppm", "ppm (mg/kg)"},
 
-    "manganese": {"mg/kg"},
+    "manganese": {"mg/kg", "ppm", "ppm (mg/kg)"},
 
-    "boron": {"mg/kg"},
+    "boron": {"mg/kg", "ppm", "ppm (mg/kg)"},
 }
-
 
 def is_valid_number(value):
     """Reject booleans, nonnumbers and nonfinite values."""
